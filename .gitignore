@@ -1,0 +1,13 @@
+node_modules
+.DS_Store
+**/build
+**/doc_build
+**/dist
+**/es
+**/coverage
+
+.turbo
+
+.cspellcache
+
+node_modules/
