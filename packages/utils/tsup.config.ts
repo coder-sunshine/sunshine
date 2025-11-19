@@ -5,7 +5,7 @@ export default defineConfig({
   dts: true,
   splitting: false,
   sourcemap: false,
-  minify: false,
+  minify: true,
   clean: true,
   format: ['esm', 'cjs'],
   outExtension({ format }) {
