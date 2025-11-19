@@ -7,10 +7,10 @@ import prettier from 'eslint-plugin-prettier'
 
 export default defineConfig([
   {
+    ignores: ['node_modules', 'dist'],
     extends: [js.configs.recommended, ...tseslint.configs.recommended],
     files: ['**/*.{js,jsx,ts,tsx}'],
     rules: {
-      'no-console': 'error',
       'simple-import-sort/imports': 'error',
       'simple-import-sort/exports': 'error',
       'prettier/prettier': 'error',
