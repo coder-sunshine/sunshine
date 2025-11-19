@@ -9,11 +9,25 @@
   "bin": {
     "deploy": "./bin/index.js"
   },
+  "files": [
+    "dist",
+    "bin",
+    "README.md",
+    "SETUP.md",
+    "QUICK_START.md",
+    ".env.example"
+  ],
   "scripts": {
     "build": "tsup",
     "dev": "tsup --watch"
   },
-  "keywords": [],
+  "keywords": [
+    "deploy",
+    "cli",
+    "ssh",
+    "server",
+    "automation"
+  ],
   "author": "",
   "license": "ISC",
   "packageManager": "pnpm@10.21.0",

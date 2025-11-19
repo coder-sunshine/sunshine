@@ -9,5 +9,5 @@
       "addWords": true
     }
   ],
-  "ignorePaths": ["**/node_modules/**", "**/dist/**"]
+  "ignorePaths": ["**/node_modules/**", "**/dist/**", "**/*.md"]
 }
