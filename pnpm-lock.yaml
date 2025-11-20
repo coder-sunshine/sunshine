@@ -68,7 +68,7 @@ importers:
 
   packages/deploy:
     dependencies:
-      '@sunshine/utils':
+      '@sunshine-monorepo/utils':
         specifier: workspace:*
         version: link:../utils
       archiver:

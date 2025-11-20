@@ -1,5 +1,5 @@
 {
-  "name": "@sunshine/deploy",
+  "name": "@sunshine-monorepo/deploy",
   "version": "1.0.0",
   "description": "一个快捷部署项目的小工具",
   "type": "module",
@@ -19,7 +19,8 @@
   ],
   "scripts": {
     "build": "tsup",
-    "dev": "tsup --watch"
+    "dev": "tsup --watch",
+    "publish": "npm publish"
   },
   "keywords": [
     "deploy",
@@ -37,7 +38,7 @@
     "tsup": "^8.5.1"
   },
   "dependencies": {
-    "@sunshine/utils": "workspace:*",
+    "@sunshine-monorepo/utils": "workspace:*",
     "commander": "^14.0.2",
     "node-ssh": "^13.2.1",
     "figlet": "^1.9.4",
@@ -47,5 +48,8 @@
     "archiver": "^7.0.1",
     "fs-extra": "^11.3.2",
     "dotenv": "^17.2.3"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }

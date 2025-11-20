@@ -1,6 +1,6 @@
 import path from 'node:path'
 
-import { logger } from '@sunshine/utils'
+import { logger } from '@sunshine-monorepo/utils'
 import archiver from 'archiver'
 import chalk from 'chalk'
 import { execSync } from 'child_process'

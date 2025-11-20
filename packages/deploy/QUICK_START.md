@@ -5,7 +5,7 @@
 ### 1️⃣ 安装
 
 ```bash
-npm install -g @sunshine/deploy
+npm install -g @sunshine-monorepo/deploy
 ```
 
 ### 2️⃣ 配置

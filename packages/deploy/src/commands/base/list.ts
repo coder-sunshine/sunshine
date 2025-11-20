@@ -1,4 +1,4 @@
-import { logSymbols } from '@sunshine/utils'
+import { logSymbols } from '@sunshine-monorepo/utils'
 import chalk from 'chalk'
 import { Command } from 'commander'
 import { table, TableUserConfig } from 'table'

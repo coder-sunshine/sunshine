@@ -1,4 +1,4 @@
-# @sunshine/deploy 文档索引
+# @sunshine-monorepo/deploy 文档索引
 
 ## 📚 文档导航
 

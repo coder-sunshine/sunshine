@@ -1,13 +1,13 @@
-# @sunshine/deploy
+# @sunshine-monorepo/deploy
 
 一个快捷部署项目到远程服务器的 CLI 工具。
 
 ## 安装
 
 ```bash
-npm install -g @sunshine/deploy
+npm install -g @sunshine-monorepo/deploy
 # 或
-pnpm add -g @sunshine/deploy
+pnpm add -g @sunshine-monorepo/deploy
 ```
 
 ## 快速开始

@@ -1,5 +1,5 @@
 {
-  "name": "sunshine",
+  "name": "sunshine-monorepo",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
@@ -11,9 +11,10 @@
     "commit": "git-cz",
     "prepare": "husky",
     "preinstall": "npx only-allow pnpm",
-    "dev:deploy": "pnpm --filter @sunshine/deploy run dev",
+    "dev:deploy": "pnpm --filter @sunshine-monorepo/deploy run dev",
     "build": "turbo run build",
-    "dev": "turbo run dev"
+    "dev": "turbo run dev",
+    "publish:deploy": "pnpm --filter @sunshine-monorepo/deploy run publish"
   },
   "keywords": [],
   "author": {

@@ -1,13 +1,13 @@
-# @sunshine/deploy 配置指南
+# @sunshine-monorepo/deploy 配置指南
 
 ## 同事使用步骤
 
 ### 第一步：安装工具
 
 ```bash
-npm install -g @sunshine/deploy
+npm install -g @sunshine-monorepo/deploy
 # 或使用 pnpm
-pnpm add -g @sunshine/deploy
+pnpm add -g @sunshine-monorepo/deploy
 ```
 
 ### 第二步：创建配置文件
