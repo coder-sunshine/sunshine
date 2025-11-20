@@ -1,6 +1,6 @@
 {
   "name": "@sunshine-monorepo/deploy",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "一个快捷部署项目的小工具",
   "type": "module",
   "main": "dist/index.cjs",
