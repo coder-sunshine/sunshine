@@ -14,7 +14,7 @@
     "dev:deploy": "pnpm --filter @sunshine-monorepo/deploy run dev",
     "build": "turbo run build",
     "dev": "turbo run dev",
-    "publish:deploy": "pnpm --filter @sunshine-monorepo/deploy run publish"
+    "publish": "pnpm -r --filter './packages/*' publish"
   },
   "keywords": [],
   "author": {

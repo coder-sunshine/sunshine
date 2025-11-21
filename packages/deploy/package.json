@@ -11,16 +11,12 @@
   },
   "files": [
     "dist",
-    "bin",
-    "README.md",
-    "SETUP.md",
-    "QUICK_START.md",
-    ".env.example"
+    "bin"
   ],
   "scripts": {
     "build": "tsup",
     "dev": "tsup --watch",
-    "publish": "pnpm publish"
+    "prepublish": "tsup"
   },
   "keywords": [
     "deploy",
